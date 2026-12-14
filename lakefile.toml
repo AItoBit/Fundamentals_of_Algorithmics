@@ -1,0 +1,68 @@
+name = "Fundamentals"
+version = "0.1.0"
+defaultTargets = ["ChapterOne", "ChapterTwo", "ChapterThree", "ChapterFour", "ChapterFive", "ChapterSix", "ChapterSeven", "ChapterEight", "ChapterNine", "ChapterTen", "ChapterEleven", "ChapterTwelve"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.24.0"
+
+[[lean_lib]]
+name = "ChapterOne"
+srcDir = "01_Preliminaries"
+roots = ["Foundations", "Multiplication", "Tiling", "Induction", "Constructive", "InductiveCosts", "Limits", "Hopital", "Series", "SeriesExercises", "Counting", "Probability"]
+
+[[lean_lib]]
+name = "ChapterTwo"
+srcDir = "02_Elementary_Algorithmics"
+roots = ["Elementary", "Sorting", "Fibonacci"]
+
+[[lean_lib]]
+name = "ChapterThree"
+srcDir = "03_Asymptotic_Notation"
+roots = ["Asymptotic", "GrowthExercises"]
+
+[[lean_lib]]
+name = "ChapterFour"
+srcDir = "04_Analysis_of_Algorithms"
+roots = ["Control", "Average", "Amortized", "Guesswork", "Characteristic", "RecurrenceExamples", "Changes", "Master"]
+
+[[lean_lib]]
+name = "ChapterFive"
+srcDir = "05_Some_Data_Structures"
+roots = ["ElementaryStructures", "HeapSort", "BinomialHeaps", "DisjointSets"]
+
+[[lean_lib]]
+name = "ChapterSix"
+srcDir = "06_Greedy_Algorithms"
+roots = ["Coins", "RadixCoins", "SpanningTree", "Dijkstra", "Fractional", "Service", "Deadlines", "LateSlots"]
+
+[[lean_lib]]
+name = "ChapterSeven"
+srcDir = "07_Divide-and-Conquer"
+roots = ["DivideArithmetic", "SearchSort", "Median", "Exponentiation"]
+
+[[lean_lib]]
+name = "ChapterEight"
+srcDir = "08_Dynamic_Programming"
+roots = ["Diagonals", "Packing", "Floyd", "Chains", "Memory"]
+
+[[lean_lib]]
+name = "ChapterNine"
+srcDir = "09_Exploring_Graphs"
+roots = ["Games", "TreeTraversal", "GraphTraversal", "LowLinks", "DirectedSearch", "Backtracking"]
+
+[[lean_lib]]
+name = "ChapterTen"
+srcDir = "10_Probabilistic_Algorithms"
+roots = ["LasVegas", "ProbabilisticCounting", "MonteCarloIntegration", "Freivalds", "Amplification", "ModularTests", "RandomSelection", "QueensLV"]
+
+[[lean_lib]]
+name = "ChapterEleven"
+srcDir = "11_Parallel_Algorithms"
+roots = ["ParallelWork", "PointerDoubling", "ParallelPaths", "ParallelComponents", "ParallelExpressions", "SortingNetworks", "ParallelMerge", "Distributed"]
+
+[[lean_lib]]
+name = "ChapterTwelve"
+srcDir = "12_Computational_Complexity"
+roots = ["DecisionBounds", "LinearReductions", "WeightedClosure", "Complexity", "HamSearch", "Tours", "ClauseChain", "ThreeColor", "CnfColor"]

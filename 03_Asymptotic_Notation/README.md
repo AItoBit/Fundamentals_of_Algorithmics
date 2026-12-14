@@ -2,6 +2,26 @@
 
 *Fundamentals of Algorithmics* by Gilles Brassard and Paul Bratley · Starts on page 79.
 
+## Lean 4
+
+Costs are real functions of natural input sizes. Asymptotic notation records the constants and thresholds explicitly. The complete lists of function rankings in Problems 3.21–3.22 remain outside this selection.
+
+| Module | Verified results |
+| --- | --- |
+| [Asymptotic.lean](Asymptotic.lean) | Explicit O, Ω and Θ bounds, conditional estimates, smoothness and several-variable costs. |
+| [GrowthExercises.lean](GrowthExercises.lean) | Exact versus rounded powers, conditional growth, factorial staircases and failures of subtraction. |
+
+### Check this chapter
+
+Run these commands from the [project root](../) after installing the dependencies.
+
+```sh
+lake build ChapterThree
+lake env python3 scripts/check_proofs.py 3
+```
+
+## Book sections
+
 | Section | Topic | Printed page |
 | --- | --- | ---: |
 | 3.1 | Introduction | 79 |

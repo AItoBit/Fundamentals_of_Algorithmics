@@ -2,6 +2,28 @@
 
 *Fundamentals of Algorithmics* by Gilles Brassard and Paul Bratley · Starts on page 147.
 
+## Lean 4
+
+Heapsort uses a tree with vacancies. Binomial-heap cost bounds count links and roots, and deletion locates a maximum by scanning. The inverse-Ackermann bound for union-find is outside the present development.
+
+| Module | Verified results |
+| --- | --- |
+| [ElementaryStructures.lean](ElementaryStructures.lean) | Array addresses, stacks, queues, lazy clearing, tree representations and search. |
+| [HeapSort.lean](HeapSort.lean) | Heap restoration, bottom-up construction, sorted permutation and work bounds for complete shapes. |
+| [BinomialHeaps.lean](BinomialHeaps.lean) | Linking, merging, an amortized insertion bound and verified maximum deletion. |
+| [DisjointSets.lean](DisjointSets.lean) | Representatives, union by rank, path compression and a logarithmic rank bound. |
+
+### Check this chapter
+
+Run these commands from the [project root](../) after installing the dependencies.
+
+```sh
+lake build ChapterFive
+lake env python3 scripts/check_proofs.py 5
+```
+
+## Book sections
+
 | Section | Topic | Printed page |
 | --- | --- | ---: |
 | 5.1 | Arrays, stacks and queues | 147 |

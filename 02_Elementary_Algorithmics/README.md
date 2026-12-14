@@ -2,6 +2,27 @@
 
 *Fundamentals of Algorithmics* by Gilles Brassard and Paul Bratley · Starts on page 57.
 
+## Lean 4
+
+Cost theorems use the operations named in each statement. The FFT and determinant examples compare cost models. They do not implement a full FFT or a general determinant library.
+
+| Module | Verified results |
+| --- | --- |
+| [Elementary.lean](Elementary.lean) | Machine comparisons, cost thresholds, digit costs, Euclid and exhaustive gcd search. |
+| [Sorting.lean](Sorting.lean) | Insertion, selection and pigeonhole sorting, with comparison and shift counts. |
+| [Fibonacci.lean](Fibonacci.lean) | Primality, determinant cost models and iterative and recursive Fibonacci algorithms. |
+
+### Check this chapter
+
+Run these commands from the [project root](../) after installing the dependencies.
+
+```sh
+lake build ChapterTwo
+lake env python3 scripts/check_proofs.py 2
+```
+
+## Book sections
+
 | Section | Topic | Printed page |
 | --- | --- | ---: |
 | 2.1 | Introduction | 57 |
